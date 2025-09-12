@@ -2,8 +2,6 @@
 
 Professional project management platform with Kanban boards, team collaboration, and flexible deployment options. Built for software development teams who need visual task management and seamless workflow integration.
 
-**Landing Page:** [https://onix-systems-android-tasks.dev.onix.team/landing/index.html](https://onix-systems-android-tasks.dev.onix.team/landing/index.html)
-
 ## Overview
 
 Fira is a comprehensive project management solution that combines the simplicity of Kanban boards with powerful team collaboration features. The platform supports both local development and production deployment, making it suitable for teams of all sizes.
@@ -25,10 +23,9 @@ Fira is a comprehensive project management solution that combines the simplicity
 
 ## Quick Navigation
 
-- [Installation Guide](installation.md) - Get started with Fira
-- [API Documentation](api.md) - Complete API reference
-- [Deployment Guide](deployment.md) - Production deployment options
-- [Configuration](configuration.md) - System configuration and setup
+- [Installation Guide](https://github.com/Onix-Systems/Fira/wiki/Installation) - Get started with Fira
+- [Deployment Guide](https://github.com/Onix-Systems/Fira/wiki/Deployment) - Production deployment options
+- [Configuration](https://github.com/Onix-Systems/Fira/wiki/Configuration) - System configuration and setup
 
 ## Architecture Overview
 
