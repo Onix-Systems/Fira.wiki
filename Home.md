@@ -23,6 +23,7 @@ Fira is a comprehensive project management solution that combines the simplicity
 
 ## Quick Navigation
 
+- [Quick Start](https://github.com/Onix-Systems/Fira/wiki/Quick-Start) - Quick Start
 - [Installation Guide](https://github.com/Onix-Systems/Fira/wiki/Installation) - Get started with Fira
 - [Deployment Guide](https://github.com/Onix-Systems/Fira/wiki/Deployment) - Production deployment options
 - [Configuration](https://github.com/Onix-Systems/Fira/wiki/Configuration) - System configuration and setup
