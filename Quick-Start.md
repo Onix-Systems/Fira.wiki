@@ -1,26 +1,19 @@
-## 1. Clone the repository
+## 1. Download Fira
 
-```bash
-git clone https://github.com/Onix-Systems/Fira.git
-cd Fira
-```
+Download the latest release and extract it to your desired location:
 
-## 2. Start the server
+**Download Latest Release**
 
-**Linux/Mac:**
-```bash
-cd fira
-./start.sh
-```
+*Extract the downloaded ZIP file to a folder on your computer*
 
-**Windows:**
-```bash
-cd fira
-start.bat
-```
+## 2. Open Fira in your browser
 
-## 3. Open in browser
+Navigate to the extracted folder and simply double-click `index.html` to open it in your web browser
 
-Navigate to http://localhost:8080
+*Alternative: Right-click on index.html → "Open with" → Choose your preferred browser (Chrome/Edge recommended)*
 
-The project is now running with no additional dependencies required.
+## 3. Choose your projects folder
+
+Click the "Choose Folder" button in Fira and select where you want to store your projects
+
+*Uses modern File System Access API - works directly with your local files!*
