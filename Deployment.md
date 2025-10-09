@@ -22,8 +22,12 @@ Fira supports multiple deployment strategies:
 ### Quick Start
 
 ```bash
-# Clone repository
-git clone <your-repository-url>
+# Download latest release
+wget https://github.com/your-org/fira/releases/latest/download/fira.zip
+# Or download manually from GitHub Releases page
+
+# Extract archive
+unzip fira.zip
 cd fira
 
 # Start with default settings
@@ -293,10 +297,14 @@ Fira's `mini-server.py` requires **no external dependencies** - only Python 3.x 
 ```bash
 # Install Python (usually pre-installed)
 sudo apt update
-sudo apt install python3
+sudo apt install python3 unzip wget
 
-# Clone repository
-git clone <your-repository-url>
+# Download latest release
+wget https://github.com/your-org/fira/releases/latest/download/fira.zip
+# Or download manually from GitHub Releases page
+
+# Extract archive
+unzip fira.zip
 cd fira/web
 
 # Test server directly
